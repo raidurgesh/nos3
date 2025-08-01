@@ -665,10 +665,6 @@
                         <bus-name>command</bus-name>
                         <node-name>blackboard-sim-command-node</node-name>
                     </connection>
-                    <connection><type>shmem</type>
-                        <bus-name>nos3_shmem</bus-name>
-                        <node-port>nos3_mutex</node-port>
-                    </connection>
                 </connections>
                 <data-provider>
                     <type>BLACKBOARD_42_PROVIDER</type>
